@@ -31,7 +31,7 @@ Azure Functions Kafka Extension support several languages with the following sam
 | JavaScript | Node 12 sample | [Readme](javascript/README.md)| Yes |
 | PowerShell | PowerShell 6 Sample | [Readme](powershell/README.md)| No |
 | Python | Python 3.8 sample | [Readme](python/README.md)| Yes |
-| TypeScript | TypeScript sample (Node 12) | [Readme](typescript/kafka-trigger/README.md)| Yes |
+| TypeScript | TypeScript sample (Node 12) | [Readme](typescript/README.md)| Yes |
 
 ## Custom Container
 
