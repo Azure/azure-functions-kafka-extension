@@ -24,7 +24,7 @@ This library provides Quick Start for each language. General information of the 
 | JavaScript | Node 12 sample | [Readme](samples/javascript/README.md)| Yes |
 | PowerShell | PowerShell 6 Sample | [Readme](samples/powershell/README.md)| No |
 | Python | Python 3.8 sample | [Readme](samples/python/README.md)| Yes |
-| TypeScript | TypeScript sample (Node 12) | [Readme](samples/typescript/kafka-trigger/README.md)| Yes |
+| TypeScript | TypeScript sample (Node 12) | [Readme](samples/typescript/README.md)| Yes |
 
 The following direction is for C#. However, other languages work with C# extension. You can refer to the configuration parameters. 
 
